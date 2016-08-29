@@ -52,3 +52,5 @@ pry(main)> ap Mime::SET.collect(&:to_s)
 - [API on Rails tutorial](http://apionrails.icalialabs.com/book/chapter_one) by Abraham Kuri Vargas
 - [Exploring Microservices Architecture on Heroku](https://blog.codeship.com/exploring-microservices-architecture-on-heroku/) by codeship
 - [ActiveRecord Strict Validations, Minitest, and Shoulda](https://mattbrictson.com/strict-validations-minitest-and-shoulda) by Matt Brictson
+- [Creating Rails 5 API only application following JSON:API specification](https://www.simplify.ba/articles/2016/06/18/creating-rails5-api-only-application-following-jsonapi-specification/) by simplify.ba
+- [Building the Perfect Rails 5 API Only App](http://sourcey.com/building-the-prefect-rails-5-api-only-app/) by Kam Low
