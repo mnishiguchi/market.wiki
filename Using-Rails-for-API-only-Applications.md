@@ -1,3 +1,48 @@
+## MIME-types accepted by Rails
+- Mime (Multipurpose Internet Mail Extensions)
+
+```bash
+pry(main)> ap Mime::SET.collect(&:to_s)
+[
+    [ 0] "text/html",
+    [ 1] "text/plain",
+    [ 2] "text/javascript",
+    [ 3] "text/css",
+    [ 4] "text/calendar",
+    [ 5] "text/csv",
+    [ 6] "text/vcard",
+    [ 7] "image/png",
+    [ 8] "image/jpeg",
+    [ 9] "image/gif",
+    [10] "image/bmp",
+    [11] "image/tiff",
+    [12] "image/svg+xml",
+
+    [13] "video/mpeg",
+    [14] "application/xml",
+    [15] "application/rss+xml",
+    [16] "application/atom+xml",
+    [17] "application/x-yaml",
+    [18] "multipart/form-data",
+    [19] "application/x-www-form-urlencoded",
+    [20] "application/json",
+    [21] "application/pdf",
+    [22] "application/zip",
+    [23] "application/gzip"
+]
+=> nil
+```
+
+## Common API patterns
+- `api.example.com`
+- `example.com/api/`
+- `example.com/api/v1`
+
+### the API version through HTTP Headers.
+- advantages:
+  + Removes the version from the URL
+
+---
 
 ## Resources 
 - [https://github.com/rails-api/active_model_serializers](https://github.com/rails-api/active_model_serializers)
