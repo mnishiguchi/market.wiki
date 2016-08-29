@@ -17,7 +17,6 @@ pry(main)> ap Mime::SET.collect(&:to_s)
     [10] "image/bmp",
     [11] "image/tiff",
     [12] "image/svg+xml",
-
     [13] "video/mpeg",
     [14] "application/xml",
     [15] "application/rss+xml",
